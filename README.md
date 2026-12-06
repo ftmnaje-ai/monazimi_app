@@ -1,17 +1,19 @@
-# monazimi_app
+# تطبيق مُنظِّمي الدراسي 📚 (Monazimi App)
 
-A new Flutter project.
+تطبيق موبايل مطوّر باستخدام إطار العمل **Flutter** لمساعدة الطلاب على تنظيم مهامهم الدراسية ومتابعة إنجازها بسهولة.
 
-## Getting Started
+## ✨ مميزات التطبيق الحالية
+- **إضافة مهام دراسية:** إدخال عنوان المهمة واسم المادة المرتبطة بها.
+- **تتبع الإنجاز:** إمكانية تحديد المهمة كمكتملة مع شطب النص تلقائياً.
+- **حذف المهام:** إزالة المهام المنتهية أو غير المطلوبة بضغطة زر.
+- **دعم اللغة العربية:** واجهة مستخدم متكاملة تدعم الاتجاه من اليمين إلى اليسار (RTL).
 
-This project is a starting point for a Flutter application.
+## 🛠️ التقنيات المستخدمة
+- **Flutter & Dart**
+- **Material Design 3**
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 طريقة تشغيل المشروع
+1. تأكد من تثبيت Flutter SDK على جهازك.
+2. قم بنسخ المستودع:
+   ```bash
+   git clone [https://github.com/ftmnaje-ai/monazimi_app.git](https://github.com/ftmnaje-ai/monazimi_app.git)
